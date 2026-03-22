@@ -1,0 +1,7 @@
+[theme]
+primaryColor = "#ffc000"
+backgroundColor = "#001132"
+secondaryBackgroundColor = "#8497b0"
+textColor = "#ffffff"
+font = "Montserrat:https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap, sans-serif"
+baseFontSize = 18

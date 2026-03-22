@@ -1,0 +1,58 @@
+[project]
+name = "datathon-defasagem"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.135.1",
+    "gdown>=5.2.1",
+    "imbalanced-learn>=0.14.1",
+    "numpy>=2.4.3",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.3",
+    "pydantic>=2.12.5",
+    "pydantic-settings>=2.13.1",
+    "python-dotenv>=1.2.2",
+    "scikit-learn>=1.8.0",
+    "streamlit>=1.55.0",
+    "unidecode>=1.4.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+    "matplotlib>=3.10.8",
+    "ruff>=0.15.7",
+    "seaborn>=0.13.2",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+    "ANN",
+    "B",
+    "E",
+    "F",
+    "I",
+    "N",
+    "PD",
+    "PT",
+    "RET",
+    "SIM",
+    "UP",
+    "W",
+    "FAST",
+]
+ignore = ["ANN401", "N803", "N806", "PD901"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
