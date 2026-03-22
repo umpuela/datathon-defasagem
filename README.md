@@ -20,11 +20,11 @@ O projeto segue o padrão de **Arquitetura Medalhão**:
 
 ## Demonstração de funcionalidades
 
-Confira a documentação da API:
+Confira a [documentação da API](https://datathon-defasagem.onrender.com/docs):
 
 ![API do FastAPI com documentação Swagger.](/assets/api_usage.gif)
 
-Confira o [sistema de predição de risco de defasagem](https://obesity-cdss-fiap.streamlit.app/) em ação categorizando um aluno em tempo real:
+Confira o [sistema de predição de risco de defasagem](https://datathon-defasagem-fiap.streamlit.app/) em ação categorizando um aluno em tempo real:
 
 ![Interface do Streamlit com predição de risco de defasagem.](assets/app_usage.gif)
 
