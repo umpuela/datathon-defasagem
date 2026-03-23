@@ -56,17 +56,22 @@ Para rodar o projeto, certifique-se que você tenha instalado os seguintes pré-
    source .venv/bin/activate  # Linux/Mac
    # .venv\Scripts\activate   # Windows
    ```
-5. **Treine o modelo:**
+5. **Processe os dados**:
+   ```shell
+   uv run -m datathon_defasagem.ingestion.process_bronze_to_silver
+   uv run -m datathon_defasagem.ingestion.process_silver_to_gold
+   ```
+6. **Treine o modelo:**
    ```shell
    uv run -m datathon_defasagem.train.train
    ```
-6. **Inicie a API (terminal 1):**
+7. **Inicie a API (terminal 1):**
 
    ```shell
    uv run uvicorn datathon_defasagem.api.main:app --reload
    ```
 
-7. **Inicie o frontend (terminal 2):**
+8. **Inicie o frontend (terminal 2):**
 
    ```shell
    uv run streamlit run src/datathon_defasagem/app/dashboard.py
@@ -78,3 +83,23 @@ Acesse a API e o frontend localmente:
 - Frontend: `http://localhost:8501`
 
 </details>
+
+## Estrutura do projeto
+
+```plaintext
+datathon-defasagem/
+├── .streamlit/            # Configurações visuais do frontend
+├── data/                  # Dados bronze, silver e gold
+├── models/                # Artefatos do modelo
+├── notebooks/             # Notebooks Jupyter
+├── assets/                # Relatórios, imagens e GIFs usados neste README
+├── src/
+│   └── datathon-defasagem/
+│       ├── api/           # Backend FastAPI
+│       ├── app/           # Frontend Streamlit
+│       ├── ingestion/     # Processamento de dados
+│       ├── train/         # Pipeline de treino de Machine Learning
+│       └── config.py      # Configuração global
+├── pyproject.toml         # Gerenciamento de dependências (UV)
+└── README.md
+```
